@@ -60,7 +60,8 @@ La commande `git checkout master` permet de quitter l’état Detached HEAD et d
 
 Nous avons créé le dépôt `TP_GiT` sur GitHub. Le clonage SSH a échoué (`Permission denied (publickey)`), puis nous avons utilisé HTTPS pour obtenir une copie locale. La réussite du clonage HTTPS est confirmée par les opérations suivantes.
 
-![Étape 11 — Création et clonage du dépôt GitHub](imagedevops/Screenshot%202026-11-30%20224956.png)
+<img width="743" height="265" alt="Screenshot 2026-11-30 224956" src="https://github.com/user-attachments/assets/3477c7be-3b8d-4aad-a67a-379d3968e25d" />
+
 
 ## Étape 12 — Première révision
 
