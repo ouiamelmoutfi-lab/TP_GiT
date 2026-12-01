@@ -1,6 +1,4 @@
-# TP1<img width="680" height="675" alt="Screenshot 2026-11-30 082250" src="https://github.com/user-attachments/assets/ae7fed65-1c88-48fc-ac43-9ac9a5728132" />
- Git — DevOps
-
+# TP1 Git — DevOps
 
 
 ## Objectif
