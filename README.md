@@ -67,7 +67,7 @@ Nous avons créé le dépôt `TP_GiT` sur GitHub. Le clonage SSH a échoué (`Pe
 
 Nous avons créé `description.txt`, utilisé `git add`, puis `git commit` sans `-m` afin de saisir le message dans l’éditeur Vim. Le premier commit est `f866438`.
 
-<img width="743" height="265" alt="Screenshot 2026-11-30 224956" src="https://github.com/user-attachments/assets/20f26476-6fca-4fd1-92cc-9b70a64ffaad" />
+<img width="739" height="118" alt="Screenshot 2026-11-30 225157" src="https://github.com/user-attachments/assets/db5a1c1a-df1b-4a01-9655-b356a8904850" />
 
 
 ## Étape 13 — Deuxième révision
@@ -125,3 +125,76 @@ Nous avons compilé le fichier avec `javac src/java/test/Test.java` et exécuté
 
 <img width="589" height="496" alt="Screenshot 2026-12-01 145202" src="https://github.com/user-attachments/assets/33cfbbef-00e6-4af1-abb2-532014e69438" />
 
+## Réponses aux exercices
+
+Q1.
+
+Working Directory : modification des fichiers (git diff).
+
+Index : préparation des modifications (git add).
+
+Repository : stockage des commits (git commit).
+
+Q2. Le fichier est nouveau et n'est pas encore suivi par Git.
+
+Q3. git diff affiche les modifications non stagées, tandis que git diff --cached affiche les modifications stagées et permet de vérifier le contenu du prochain commit.
+
+Q4. Lors de l'exécution de git commit.
+
+Q5. Un commit doit contenir une seule création ou modification de fichier pour faciliter le suivi des changements.
+
+Q6.
+
+echo "saucisse" > hot_dog.txt
+git add hot_dog.txt
+git commit -m "Ajout hot_dog.txt"
+git log --oneline
+
+Q7. Staged : modification préparée pour le commit. Non staged : modification non préparée.
+
+Q8. Pour vérifier les modifications avant de les ajouter à l'Index.
+
+Q9. Visualiser l'historique, les branches et les fusions sous forme de graphe.
+
+Q10. git reset burger.txt annule le staging sans supprimer les modifications locales.
+
+Q11. git checkout -- burger.txt restaure le fichier depuis l'Index, avec un risque de perte des modifications non stagées.
+
+Q12. Utiliser git reset burger.txt pour annuler le staging sans perdre la modification.
+
+Q13. Utiliser git restore --source=HEAD --staged --worktree burger.txt pour revenir au dernier commit.
+
+Q14. git checkout COMMIT_ID revient à un ancien commit. git log affiche alors uniquement son historique accessible.
+
+Q15. git log --all affiche l'historique accessible depuis toutes les références.
+
+Q16. Detached HEAD signifie que HEAD pointe directement vers un commit. Les nouveaux commits risquent de devenir difficiles à retrouver sans branche.
+
+Q17. Utiliser git checkout master ou git checkout main.
+
+Q18. git clone crée une copie locale et configure automatiquement le remote origin.
+
+Q19. Le commit reste local tant qu'un git push n'est pas effectué.
+
+Q20. git push origin master envoie les commits locaux de master vers le dépôt distant.
+
+Q21. git pull récupère et intègre les nouvelles modifications dans la seconde copie.
+
+Q22. Deux méthodes de restauration :
+
+git checkout -- description.txt
+git restore description.txt
+
+Q23. Le clone récupère uniquement les commits disponibles sur GitHub au moment du clonage.
+
+Q24. git branch et git status indiquent la branche courante. Dans git branch, elle est marquée par *.
+
+Q25. git branch fr-main crée une branche sans basculer dessus.
+
+Q26. git checkout fr-main permet de changer de branche, tandis que le checkout d'un commit place HEAD en mode détaché.
+
+Q27. Les trois commits permettent d'isoler chaque modification : Affiche 1, Affiche 2 et Affiche 3.
+
+Q28. Le merge modifie la branche courante en intégrant les modifications de l'autre branche.
+
+Q29. Un commit de merge représente une fusion et possède au moins deux parents. Il est visible avec git log --graph --pretty=short. Une fusion Fast-forward ne crée pas de commit de merge.
